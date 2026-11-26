@@ -11,6 +11,11 @@ over between COSMIC on Linux and macOS. Super maps to Option.
    brew install --cask nikitabobko/tap/aerospace
    ```
 
+   Optional, for the COSMIC-style outline on the focused window:
+   ```bash
+   brew tap felixkratz/formulae && brew install borders
+   ```
+
 2. Clone this repo to `~/.config/aerospace`. `cosmic-actions.py` is called from there and needs
    `/opt/homebrew/bin/python3`.
 
