@@ -16,7 +16,7 @@ and https://support.system76.com/support/pop-cosmic-keyboard-shortcuts.
 | ⌥⇧1–9 | Move window to workspace and follow |
 | ⌥0 / ⌥⇧0 | Last workspace / move window there |
 | ⌥Tab / ⌥⇧Tab | AltTab.app visual window switcher |
-| Tap ⌥ alone | Raycast (Karabiner rule sends ⌥Space) |
+| Tap ⌥ alone | Spotlight (Karabiner rule sends ⌘Space) |
 | ⌥Q / ⌥F4 | Close window |
 | ⌥M | AeroSpace fullscreen (maximize within workspace) |
 | ⌥F11 | Native macOS fullscreen |

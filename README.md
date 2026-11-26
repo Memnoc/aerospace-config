@@ -19,7 +19,7 @@ over between COSMIC on Linux and macOS. Super maps to Option.
    The panel expects the macOS menu bar set to auto-hide (System Settings > Control Center).
    AltTab (`brew install --cask alt-tab`) handles Option-Tab.
    Karabiner-Elements (`brew install --cask karabiner-elements`) makes a lone Option tap send
-   Option-Space (set that as Raycast's hotkey). Copy the rule, then enable it under
+   Command-Space (Spotlight). Copy the rule, then enable it under
    Complex Modifications > Add rule:
    ```bash
    mkdir -p ~/.config/karabiner/assets/complex_modifications
