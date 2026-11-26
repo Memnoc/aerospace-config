@@ -15,7 +15,8 @@ and https://support.system76.com/support/pop-cosmic-keyboard-shortcuts.
 | ⌥1–9 | Workspace 1–9 |
 | ⌥⇧1–9 | Move window to workspace and follow |
 | ⌥0 / ⌥⇧0 | Last workspace / move window there |
-| ⌥Tab / ⌥⇧Tab | Next/previous window in workspace tree order |
+| ⌥Tab / ⌥⇧Tab | AltTab.app visual window switcher |
+| Tap ⌥ alone | Raycast (Karabiner rule sends ⌥Space) |
 | ⌥Q / ⌥F4 | Close window |
 | ⌥M | AeroSpace fullscreen (maximize within workspace) |
 | ⌥F11 | Native macOS fullscreen |
@@ -40,12 +41,11 @@ zoom, media controls, and Command-Tab retain their native behavior.
 
 ## Differences from COSMIC
 
-- AeroSpace cannot bind a modifier key alone, or select parent/child containers
-  (COSMIC Super-U/I). Those are not mapped.
+- AeroSpace cannot bind a modifier key alone; Karabiner-Elements covers tapping ⌥.
+  Parent/child container selection (COSMIC Super-U/I) is not mapped.
 - Accordion approximates stacking; it does not provide COSMIC's actual tabs.
 - Resize modes stay active until Escape/Enter and resize dimensions rather than
   a particular edge. You can keep Option/Shift held while using direction keys.
-- Window cycling uses workspace tree order, not COSMIC's visual window switcher.
 - Workspace tiling toggles existing windows only. Newly opened windows still tile,
   and toggling back does not restore the previous container structure or distinguish
   windows that were already floating. It does not disable AeroSpace globally.

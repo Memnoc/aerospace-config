@@ -11,10 +11,13 @@ over between COSMIC on Linux and macOS. Super maps to Option.
    brew install --cask nikitabobko/tap/aerospace
    ```
 
-   Optional, for the COSMIC-style outline on the focused window:
+   Optional extras (started from `after-startup-command`): `borders` draws the focused window
+   outline, `sketchybar` is the top panel (config in `sketchybar/`):
    ```bash
-   brew tap felixkratz/formulae && brew install borders
+   brew tap felixkratz/formulae && brew install borders sketchybar
    ```
+   The panel expects the macOS menu bar set to auto-hide (System Settings > Control Center).
+   AltTab (`brew install --cask alt-tab`) handles Option-Tab.
 
 2. Clone this repo to `~/.config/aerospace`. `cosmic-actions.py` is called from there and needs
    `/opt/homebrew/bin/python3`.
