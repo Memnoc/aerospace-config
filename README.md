@@ -11,15 +11,11 @@ over between COSMIC on Linux and macOS. Super maps to Option.
    brew install --cask nikitabobko/tap/aerospace
    ```
 
-   Optional extras (started from `after-startup-command`): `borders` draws the focused window
-   outline, `sketchybar` is the top panel (config in `sketchybar/`):
+   Optional: `borders` draws the focused window outline (started from `after-startup-command`):
    ```bash
-   brew tap felixkratz/formulae && brew install borders sketchybar blueutil
+   brew tap felixkratz/formulae && brew install borders
    ```
-   The panel expects the macOS menu bar set to auto-hide (System Settings > Control Center).
-   `blueutil` drives the Bluetooth toggle in the panel's control centre popup.
-   AltTab (`brew install --cask alt-tab`) handles Option-Tab.
-   Karabiner-Elements (`brew install --cask karabiner-elements`) makes a lone Option tap send
+   Optional: Karabiner-Elements (`brew install --cask karabiner-elements`) makes a lone Option tap send
    Command-Space (Spotlight). Copy the rule, then enable it under
    Complex Modifications > Add rule:
    ```bash

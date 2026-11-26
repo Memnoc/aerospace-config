@@ -15,7 +15,7 @@ and https://support.system76.com/support/pop-cosmic-keyboard-shortcuts.
 | ⌥1–9 | Workspace 1–9 |
 | ⌥⇧1–9 | Move window to workspace and follow |
 | ⌥0 / ⌥⇧0 | Last workspace / move window there |
-| ⌥Tab / ⌥⇧Tab | AltTab.app visual window switcher |
+| ⌥Tab / ⌥⇧Tab | Next/previous window in workspace tree order |
 | Tap ⌥ alone | Spotlight (Karabiner rule sends ⌘Space) |
 | ⌥Q / ⌥F4 | Close window |
 | ⌥M | AeroSpace fullscreen (maximize within workspace) |
@@ -49,6 +49,7 @@ zoom, media controls, and Command-Tab retain their native behavior.
 - Workspace tiling toggles existing windows only. Newly opened windows still tile,
   and toggling back does not restore the previous container structure or distinguish
   windows that were already floating. It does not disable AeroSpace globally.
+- Window cycling uses workspace tree order, not COSMIC's visual window switcher.
 - Directional window moves use AeroSpace's boundary behavior rather than COSMIC's
   automatic progression across workspaces and displays.
 - Last workspace means the last entry in AeroSpace's workspace order.
